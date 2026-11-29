@@ -84,7 +84,9 @@ countdown.
 
 ![Quiz Paper](docs/screenshots/teacher-quiz.png)
 
-![Student Quiz and Live](docs/screenshots/student-quiz-live.png)
+![Student Quiz](docs/screenshots/student-quiz-live.png)
+
+![Student Live](docs/screenshots/student-live.png)
 
 ## Accounts and access
 
