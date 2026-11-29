@@ -12,12 +12,12 @@ Debates run a fixed four-round classroom discussion with optional Immerse 3D
 The sidebar has four groups. There is no separate Admin role — only teacher and
 student surfaces.
 
-| Group | Teacher | Student |
-| --- | --- | --- |
-| Studyform | Agents, Teams | Agents, Teams |
-| Brainform | RAG, Voices, Knowledge | RAG, Voices |
-| Chatform | Chat with Agent, Chat with Team | Chat with Agent, Chat with Team |
-| Classroom | Debates, Quizzes, Accounts | Live, Quiz |
+| Group     | Teacher                         | Student                         |
+| --------- | ------------------------------- | ------------------------------- |
+| Studyform | Agents, Teams                   | Agents, Teams                   |
+| Brainform | RAG, Voices, Knowledge          | RAG, Voices                     |
+| Chatform  | Chat with Agent, Chat with Team | Chat with Agent, Chat with Team |
+| Classroom | Debates, Quizzes, Accounts      | Live, Quiz                      |
 
 Record for assessments lives under Quizzes (teacher Submissions) and Quiz
 (student results), not under Brainform.
@@ -132,13 +132,13 @@ flowchart LR
 
 ## Tech stack
 
-| Layer | Choice |
-| --- | --- |
-| Frontend | Next.js 16, React 19, Tailwind CSS 4, neobrutalism-inspired Arcade UI; pnpm 11.19.0, Node.js 24.14.0 |
-| Backend | FastAPI, SQLAlchemy, Alembic, Pydantic; Python 3.12; uv; Agno 3.0.11 (public SDK) |
-| Data | PostgreSQL 16 |
-| Gateway | Caddy 2 |
-| Models | DashScope for chat, embedding, TTS, and voice clone; DeepL for translation; mock providers when unset |
+| Layer    | Choice                                                                                                |
+| -------- | ----------------------------------------------------------------------------------------------------- |
+| Frontend | Next.js 16, React 19, Tailwind CSS 4, neobrutalism-inspired Arcade UI; pnpm 11.19.0, Node.js 24.14.0  |
+| Backend  | FastAPI, SQLAlchemy, Alembic, Pydantic; Python 3.12; uv; Agno 3.0.11 (public SDK)                     |
+| Data     | PostgreSQL 16                                                                                         |
+| Gateway  | Caddy 2                                                                                               |
+| Models   | DashScope for chat, embedding, TTS, and voice clone; DeepL for translation; mock providers when unset |
 
 The migration head is `0096_learning_research_consent` (`ALEMBIC_HEAD` in
 `backend/app/core/db.py`). The backend migrates to that head on startup.
@@ -177,12 +177,12 @@ them or put them in screenshots.
 New environments default to mock providers (`LLM_PROVIDER=mock` and related
 flags). Students can register from the sign-in page.
 
-| Action | Command |
-| --- | --- |
-| Start | `docker compose up -d --wait` |
-| Stop | `docker compose stop` |
+| Action                               | Command                               |
+| ------------------------------------ | ------------------------------------- |
+| Start                                | `docker compose up -d --wait`         |
+| Stop                                 | `docker compose stop`                 |
 | Rebuild after code or `.env` changes | `docker compose up -d --build --wait` |
-| Status | `docker compose ps` |
+| Status                               | `docker compose ps`                   |
 
 After the LAN address changes, refresh the classroom public origin so the QR
 code and CSRF origin match the browser URL (including port):
