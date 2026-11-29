@@ -139,3 +139,11 @@ Catalog +4 rigged philosophers:socrates/plato/hume/descartes.glb(template ids sa
 ## Nov24 login research consent
 
 Optional login checkbox + bilingual static PDF (`learning-data-consent-v1`); per-account `user_learning_research_consents` (Alembic `0096_learning_research_consent`); default false; write/revoke only after successful password auth; device-local hashed-username reminder for pre-login restore; no anonymous consent API; research-export fail-closed gate deferred. Audit: keep 0095 migration test under new head; username blur must not overwrite a manual consent tick. 0 calls/deploy.
+
+## Nov29 README V2 refresh
+
+English GitHub README rewritten as full product + developer guide (V2): role map,
+Studyform/Brainform/Chatform/Classroom (Quiz taking window, Immerse beta, Egg),
+consent recorded/export gating deferred, Alembic `0096_learning_research_consent`,
+deploy points to AGENTS/RELEASE_POLICY only. Mock Demo screenshots replaced under
+`docs/screenshots/`. 0 calls/deploy.
