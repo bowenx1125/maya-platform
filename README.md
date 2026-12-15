@@ -5,6 +5,8 @@ Teams, and Knowledge; students chat with those Agents and take Classroom Quizzes
 Debates run a fixed four-round classroom discussion with optional Immerse 3D
 (beta). The public site is [https://app.mayaform.net/](https://app.mayaform.net/).
 
+▶ Watch the 2-minute intro video: [docs/mayaform-intro.mp4](docs/mayaform-intro.mp4)
+
 ![Sign-in with optional research consent](docs/screenshots/login.png)
 
 ## Product map by role
